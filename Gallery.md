@@ -1,4 +1,5 @@
-* [Color Sublime](http://colorsublime.com/)
+* [Color Sublime](http://colorsublime.com/) (Sublime Text)
 * [DevThemez](http://devthemez.com/themes/dracula) (Sublime Text)
 * [DevThemez](http://devthemez.com/themes/dracula-for-chrome) (Chrome DevTools)
-* [Package Control](https://sublime.wbond.net/packages/Dracula%20Color%20Scheme)
+* [Package Control](https://sublime.wbond.net/packages/Dracula%20Color%20Scheme) (Sublime Text)
+* [Studio Styles](http://studiostyl.es/schemes/dracula-1) (Visual Studio)
