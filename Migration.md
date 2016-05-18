@@ -1,4 +1,4 @@
-- [ ] alfred
+- [x] alfred
 - [x] atom
 - [x] coda
 - [x] conemu
