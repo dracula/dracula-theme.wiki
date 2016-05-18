@@ -1,20 +1,20 @@
 - [ ] alfred
-- [ ] atom
-- [ ] coda
-- [ ] conemu
-- [ ] emacs
-- [ ] highlightjs
-- [ ] iterm
-- [ ] jetbrains
-- [ ] lightpaper
-- [ ] liteide
-- [ ] pygments
-- [ ] sequel-pro
-- [ ] slack
-- [ ] terminal
-- [ ] ulysses
+- [x] atom
+- [x] coda
+- [x] conemu
+- [x] emacs
+- [x] highlightjs
+- [x] iterm
+- [x] jetbrains
+- [x] lightpaper
+- [x] liteide
+- [x] pygments
+- [x] sequel-pro
+- [x] slack
+- [x] terminal
+- [x] ulysses
 - [ ] vim
 - [ ] visual-studio-code
 - [ ] visual-studio
-- [ ] xcode
+- [x] xcode
 - [ ] zsh
