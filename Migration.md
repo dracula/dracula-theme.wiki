@@ -17,4 +17,4 @@
 - [ ] visual-studio-code
 - [ ] visual-studio
 - [x] xcode
-- [ ] zsh
+- [x] zsh
