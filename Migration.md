@@ -13,8 +13,8 @@
 - [x] slack
 - [x] terminal
 - [x] ulysses
-- [ ] vim
+- [x] vim
 - [ ] visual-studio-code
-- [ ] visual-studio
+- [x] visual-studio
 - [x] xcode
 - [x] zsh
