@@ -15,6 +15,6 @@
 - [x] ulysses
 - [x] vim
 - [x] visual-studio-code
-- [ ] visual-studio
+- [x] visual-studio
 - [x] xcode
 - [x] zsh
